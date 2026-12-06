@@ -7,4 +7,5 @@
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/crumpet/omni_crumpet.mk \
     $(LOCAL_DIR)/cupcake/omni_cupcake.mk \
-    $(LOCAL_DIR)/donut/omni_donut.mk
+    $(LOCAL_DIR)/donut/omni_donut.mk \
+    $(LOCAL_DIR)/kyanite/omni_kyanite.mk

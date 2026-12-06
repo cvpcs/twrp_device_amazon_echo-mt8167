@@ -1,0 +1,5 @@
+on init
+    write /sys/bus/i2c/devices/2-002d/leds/aw9120_led/echoux "off"
+
+on shutdown
+    write /sys/bus/i2c/devices/2-002d/leds/aw9120_led/echoux "off"

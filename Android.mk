@@ -6,6 +6,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter cupcake donut crumpet,$(TARGET_DEVICE)),)
+ifneq ($(filter cupcake donut crumpet kyanite,$(TARGET_DEVICE)),)
 include $(call all-subdir-makefiles,$(LOCAL_PATH))
 endif

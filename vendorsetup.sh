@@ -7,3 +7,4 @@
 add_lunch_combo omni_crumpet-eng
 add_lunch_combo omni_cupcake-eng
 add_lunch_combo omni_donut-eng
+add_lunch_combo omni_kyanite-eng
